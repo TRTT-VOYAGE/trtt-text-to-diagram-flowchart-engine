@@ -1,4 +1,4 @@
-# trtt-text-to-diagram-flowchart-engine
+# TRTT Text-to-Diagram Flowchart Engine
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
